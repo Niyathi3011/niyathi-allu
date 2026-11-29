@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Niyathi Allu — Research Engineer, Post-Training & Evals</title>
-  <meta name="description" content="Niyathi Allu, Research Engineer at ByteDance Seed working on LLM post-training and evaluation: reward models, LLM-as-a-judge and agent evals.">
+  <meta name="description" content="Niyathi Allu, Research Engineer at ByteDance Seed working on LLM post-training and evaluation: agentic post-training data, RL with verifiable rewards, LLM-as-a-judge and agent benchmarks.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -476,7 +476,7 @@
       <p class="hero-title reveal reveal-delay-1">Research Engineer — Post-Training & Evals</p>
     </div>
     <div class="hero-about reveal reveal-delay-2">
-      <p>Research Engineer at <strong>ByteDance Seed</strong> working on LLM post-training and evaluation: <strong>reward models</strong>, <strong>LLM-as-a-judge</strong> and <strong>agent evals</strong>. Co-author of recent work on how input perturbations propagate through LLMs and on low-resource machine translation.</p>
+      <p>Research Engineer at <strong>ByteDance Seed</strong> working on LLM post-training and evaluation: <strong>agentic post-training data</strong>, <strong>RL with verifiable rewards</strong>, <strong>LLM-as-a-judge</strong> and <strong>agent benchmarks</strong>. Co-author of papers at the NeurIPS 2026 InterpScience workshop and the EACL 2026 LoResMT workshop.</p>
     </div>
     <div class="hero-icons reveal reveal-delay-2">
       <a href="https://linkedin.com/in/niyathi-allu" target="_blank" class="icon-btn" aria-label="LinkedIn" title="LinkedIn">
@@ -536,14 +536,20 @@
         </div>
         <div class="exp-body">
           <div class="exp-area">
-            <div class="exp-area-label">Post-Training & Evals (Seed)</div>
-            <p class="exp-desc">Working on LLM post-training and evaluation at ByteDance Seed, with a focus on <strong>reward models</strong>, <strong>LLM-as-a-judge</strong> systems and <strong>agent evals</strong>.</p>
+            <div class="exp-area-label">Agentic Evaluation & Benchmarking</div>
+            <p class="exp-desc">Built scalable benchmark infrastructure for evaluating LLM agents on real-world coding and agentic tasks: automated repository and task construction, ground-truth extraction from GitHub, containerized test environments, sandboxed agent execution and test-based pass/fail verification.</p>
+            <p class="exp-desc">Built a <strong>Harbor-based evaluation harness</strong> for verifying agent trajectories, covering <strong>843+ high-quality tasks</strong>, with a new ground-truth extraction pipeline for benchmarking tool use and function calling across multi-step tasks.</p>
+          </div>
+          <div class="exp-area">
+            <div class="exp-area-label">Agentic Data & Post-Training</div>
+            <p class="exp-desc">Built agentic post-training datasets for the <strong>Doubao Seed</strong> model covering software engineering and tool-use tasks, produced through sandboxed agent rollouts, test-based verification and automated quality filtering, giving <strong>4K verified trajectories</strong>.</p>
+            <p class="exp-desc">Built an agentic code-generation pipeline that turns natural-language instructions into Excel transformations; collected rollouts with verifiable rewards and optimized policies with <strong>GRPO</strong>, improving task completion from <strong>58% to 82%</strong>.</p>
           </div>
           <div class="exp-area">
             <div class="exp-area-label">Alignment & Prompt Optimization</div>
             <p class="exp-desc">Developed domain-agnostic prompt optimization algorithms for applications with sparse, noisy, or inconsistent data, leveraging adaptive context selection, domain-aware memory storage, and genetic routing strategies — achieving an average <strong>29.4% improvement in accuracy</strong> across multiple heterogeneous domain datasets.</p>
             <p class="exp-desc">Built an <strong>agentic pipeline</strong> with prompt optimization workflows enabling autonomous reasoning, sequential decision-making, and iterative refinement to improve performance across multi-domain tasks.</p>
-            <p class="exp-desc">Synthesized a <strong>multi-turn dialogue dataset</strong> in collaboration with the foundational model team using dialog inpainting for training LLMs, improving educational applications across different grade levels.</p>
+            <p class="exp-desc">Synthesized a <strong>10K multi-turn dialogue dataset</strong> in collaboration with the foundational model team using dialog inpainting for training LLMs, improving educational applications across different grade levels.</p>
           </div>
           <div class="exp-area">
             <div class="exp-area-label">Evaluation Frameworks & LLM-as-a-Judge</div>
@@ -714,15 +720,15 @@
     <div class="label reveal" style="margin-top: 64px;">Publications</div>
     <div class="pub-row reveal" style="display:grid; gap:16px;">
       <div class="pub-item">
-        <span class="pub-badge">Preprint · 2026</span>
+        <span class="pub-badge">NeurIPS 2026 · InterpScience Workshop</span>
         <div class="pub-title"><a href="https://arxiv.org/abs/2609.03322" target="_blank">How Perturbations Propagate: A Multi-Level Analysis of Robustness in Large Language Models</a></div>
         <div class="pub-venue">Dun Li Chan, Emily Liu, <strong>Niyathi Allu</strong>, Christian Hoang · arXiv:2609.03322</div>
         <div class="pub-venue" style="margin-top:8px;">How six input perturbations affect output behavior, hidden-state geometry and attention heads in GPT-2 and Qwen2.5 models. Each perturbation leaves a distinct signature that output-only metrics miss.</div>
       </div>
       <div class="pub-item">
-        <span class="pub-badge">LoResMT 2026</span>
+        <span class="pub-badge">EACL 2026 · LoResMT Workshop</span>
         <div class="pub-title"><a href="https://arxiv.org/abs/2603.16660" target="_blank">Can Linguistically Related Languages Guide LLM Translation in Low-Resource Settings?</a></div>
-        <div class="pub-venue">Aishwarya Ramasethu, <strong>Niyathi Allu</strong>, Rohin Garg, Harshwardhan Fartale, Dun Li Chan · arXiv:2603.16660</div>
+        <div class="pub-venue">Aishwarya Ramasethu, Rohin Garg, <strong>Niyathi Allu</strong>, Harshwardhan Fartale, Dun Li Chan · arXiv:2603.16660</div>
         <div class="pub-venue" style="margin-top:8px;">Whether related pivot languages and few-shot examples help LLMs translate low-resource languages at inference time, without fine-tuning.</div>
       </div>
     </div>
